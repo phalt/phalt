@@ -16,7 +16,7 @@ I live in Norwich, and work in London. 🇬🇧
 
 ## Resume / membership
 
-[Here is my resume](https://docs.google.com/document/d/1UkMVdpbXxkhQhm8TyDj7k2RY4XUmP_AhDFM8iRSQ6fI/edit?usp=sharing).
+[Here is my resume](https://paulwrites.software/cv).
 
 I have been awared [Django community membership](https://www.djangoproject.com/foundation/individual-members/#:~:text=Patryk%20Bratkowski-,Paul%20Hallett,-Paul%20McMillan).
 
