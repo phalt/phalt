@@ -9,8 +9,9 @@ I live in Norwich, and work in London. 🇬🇧
 ## My projects
 
 1) [PokeAPI](https://github.com/pokeapi/pokeapi) - The Pokemon API.
+2) [Smolscribe](https://smolscribe.dev) - Cute TUI transcriber that writes templated notes from speech.
 3) [Clientele](https://github.com/phalt/clientele) - Comprehensive API Client framework.
-4) [Zoetty](https://github.com/phalt/zoetty) - Cute little SVG terminal demos for your projects.
+4) [Zoetty](https://github.com/phalt/zoetty) - Little SVG terminal demos for your projects.
 5) [Rundot](https://github.com/phalt/rundot) - Turn markdown files into executable procedures.
 6) [Paulias](https://github.com/phalt/paulias) - Turns a markdown file into a [URL shortener website](https://paulias.dev).
 
